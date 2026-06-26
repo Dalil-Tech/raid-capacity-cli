@@ -43,6 +43,10 @@ This tool gives you the capacity and tolerance numbers. It does not model mixed 
 python -m unittest -v
 ```
 
+## Contributing
+
+This mirrors the web calculator at dalil-tech.com and is not open to outside contributions. The web version is the maintained one.
+
 ## License
 
 MIT.
